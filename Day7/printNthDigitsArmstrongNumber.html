@@ -1,0 +1,47 @@
+<!-- 
+ Que 7 :
+=======
+	Write a JavaScript program to print all Nth digit Armstrong numbers :
+	
+	Definition :
+		Armstrong numbers are special numbers that are equal to the sum of their digits raised to the power of the number of digits. 
+	
+	Description :
+		if user enter 3 as a input the program should print all 3 digit Armstrong numbers.
+
+	Sample Input : 
+		Enter a Number : 1
+	Sample Output : All 1 digits Armstrong numbers are : 1 2 3 4 5 6 7 8 9
+
+	Sample Input :
+		Enter a Number : 3
+	Sample Output : All 3 digits Armstrong numbers are : 153 370 371 407
+-->
+ <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let n = parseInt(prompt("Enter a number"));
+      let start = Math.pow(10, n - 1); //1 100
+      let end = Math.pow(10, n); //10 //100
+
+      for (let i = start; i <= end; i++) {
+        let temp = i;
+        let sum = 0;
+        while (temp != 0) {
+          let last = temp % 10;
+          sum += Math.pow(last, n);
+          temp = Math.floor(temp / 10);
+        }
+        if (sum === i) {
+          console.log(i);
+        }
+      }
+    </script>
+  </body>
+</html>

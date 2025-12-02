@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Quiz</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f5f5f5;
+        }
+        .quiz-container {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 400px;
+            max-width: 90%;
+        }
+        .question {
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+            font-weight: bold;
+        }
+        .options {
+            display: flex;
+            flex-direction: column;
+            gap: 0.8rem;
+            margin-bottom: 1.5rem;
+        }
+        button {
+            padding: 10px 15px;
+            background-color: #f0f0f0;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            cursor: pointer;
+            text-align: left;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #e0e0e0;
+        }
+        .feedback {
+            font-weight: bold;
+            margin-top: 1rem;
+            padding: 0.5rem;
+            border-radius: 5px;
+            text-align: center;
+        }
+        .correct {
+            color: #4CAF50;
+        }
+        .wrong {
+            color: #f44336;
+        }
+    </style>
+</head>
+<body>
+    <div class="quiz-container">
+        <div class="question" id="question">What is the capital of France?</div>
+        <div class="options">
+            <button onclick="checkAnswer(this, 'London')">London</button>
+            <button onclick="checkAnswer(this, 'Paris')">Paris</button>
+            <button onclick="checkAnswer(this, 'Berlin')">Berlin</button>
+            <button onclick="checkAnswer(this, 'Madrid')">Madrid</button>
+        </div>
+        <div id="feedback" class="feedback"></div>
+    </div>
+
+    <script>
+        // Quiz questions data
+        const quizData = [
+            {
+                question: "What is the capital of France?",
+                options: ["London", "Paris", "Berlin", "Madrid"],
+                correctAnswer: "Paris"
+            },
+            {
+                question: "Which planet is known as the Red Planet?",
+                options: ["Venus", "Mars", "Jupiter", "Saturn"],
+                correctAnswer: "Mars"
+            },
+            {
+                question: "What is 2 + 2?",
+                options: ["3", "4", "5", "6"],
+                correctAnswer: "4"
+            }
+        ];
+        
+        let currentQuestion = 0;
+        const questionElement = document.getElementById('question');
+        const feedbackElement = document.getElementById('feedback');
+
+        function displayQuestion() {
+            const q = quizData[currentQuestion];
+            questionElement.textContent = q.question;
+            
+            const buttons = document.querySelectorAll('.options button');
+            q.options.forEach((option, index) => {
+                buttons[index].textContent = option;
+                buttons[index].onclick = function() {
+                    checkAnswer(this, option);
+                };
+            });
+            
+            feedbackElement.textContent = '';
+            feedbackElement.className = 'feedback';
+        }
+
+        function checkAnswer(button, selectedAnswer) {
+            const correctAnswer = quizData[currentQuestion].correctAnswer;
+            
+            // Remove any previous highlights
+            document.querySelectorAll('.options button').forEach(btn => {
+                btn.style.backgroundColor = '';
+                btn.style.color = '';
+            });
+            
+            // Highlight selected button
+            button.style.backgroundColor = '#e0e0e0';
+            button.style.color = '#333';
+            
+            if (selectedAnswer === correctAnswer) {
+                feedbackElement.textContent = "Correct!";
+                feedbackElement.className = "feedback correct";
+            } else {
+                feedbackElement.textContent = "Wrong!";
+                feedbackElement.className = "feedback wrong";
+            }
+            
+            // Move to next question after a delay
+            setTimeout(() => {
+                currentQuestion = (currentQuestion + 1) % quizData.length;
+                displayQuestion();
+            }, 1500);
+        }
+
+        // Initialize the quiz
+        displayQuestion();
+    </script>
+</body>
+</html>
+
+<!-- 
+
+Que 2 :
+-------
+
+	Simple Quiz Application
+
+	A basic quiz program where users select answers and get feedback on whether they are correct.
+
+You are building a simple quiz application where:
+
+	-> The application will display one question at a time.
+	-> The question will have multiple answer options.
+
+	-> Each option will be represented by a button.
+	-> Users can click on a button to select their answer.
+
+After clicking an answer, the application will display:
+	-> "Correct!" if the answer is correct, styled in green text.
+	-> "Wrong!" if the answer is incorrect, styled in red text.
+
+The user must see instant feedback after selecting an answer.
+
+Expected Output
+	-> A question with four answer buttons is displayed.
+	-> When a user clicks a button:
+	-> Feedback ("Correct!" or "Wrong!") is displayed immediately below the question.
+	-> The feedback is styled with appropriate colors (green or red).
+
+-->

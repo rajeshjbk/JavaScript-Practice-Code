@@ -1,0 +1,52 @@
+<!-- 
+Ques 3 :
+---------
+
+Password Strength Evaluator
+
+	Develop a function to evaluate the strength of a password based on the following criteria:
+
+	- Weak: Less than 6 characters.
+
+	- Moderate: At least 6 characters, includes letters and numbers.
+
+	- Strong: At least 8 characters, includes letters, numbers, and special characters.
+	
+	Note : achieve the functionality only using the for loop in javascript.
+
+	requirements : 
+			- Take the input field of type text and a button. 
+			- create a function named validatePassword() which validates the password based on the criteria.
+			- on click of the button the validatePassword() function will be executed by reading the value of the text field match the given criteria for the password.
+			- if the password matches to given criteria alert the user with appropriate messages using the alert() function.
+			- if the text field is empty alert the user with the message "Please enter a password".
+		
+	Sample outputs :
+
+	password = "abc" → "Password Strength: Weak"
+
+	password = "abc123" → "Password Strength: Moderate"
+
+	password = "abc123$%" → "Password Strength: Strong"
+ 
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <script>
+         function validatePassword(pw)
+         {
+           let password=pw.value;
+         }
+    </script>
+</head>
+<body>
+    <label for="pwd">Enter Password: </label>
+    <input type="text" id="pwd" placeholder="Enter Your Password:">
+
+</body>
+</html>
+

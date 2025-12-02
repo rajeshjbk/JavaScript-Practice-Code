@@ -1,0 +1,19 @@
+<!-- 
+ Que 4 :  Write a 'JavaScript' program to print sum of first and last digit of given any 2 digit number 
+          and print the output on the console.
+Sample input : let number = 23;
+
+Sample Output : 5
+
+Explanation : given number is = 23 . so the result is (2+3)=5
+
+Note : Use Math.floor() function for division.
+
+-->
+          
+<script>
+    let num=parseInt(prompt("Enter two digit number"));
+    let firstDigit=num%10;
+    let lastDigit=Math.floor(num/10);
+    console.log(firstDigit+lastDigit);
+</script>

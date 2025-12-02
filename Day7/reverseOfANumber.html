@@ -1,0 +1,20 @@
+<!-- 
+Que 4 :
+=======
+
+Write 'JavaScript' program to reverse a number using while 
+
+Sample input  : Enter a number : 12345
+Sample output : Reverse : 54321
+ 
+-->
+<script>
+    let n=+prompt('Enter a number: ');
+    let revNumber=0;
+    while(n>0)
+    {
+       revNumber=revNumber*10+n%10;
+       n=Math.floor(n/10); 
+    }
+    console.log(`Reverse is : ${revNumber}`);
+</script>

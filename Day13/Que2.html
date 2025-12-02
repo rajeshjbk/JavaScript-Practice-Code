@@ -1,0 +1,20 @@
+<!-- 
+Que 2:
+-------
+Given an array colors = ['red', 'green', 'blue'], extract the first and third elements into variables primary and tertiary.
+
+sample input : 
+		const colors = ['red', 'green', 'blue'];
+sample output:
+		primary = 'red';
+		tertiary = 'blue';
+ 
+-->
+
+<script>
+    const colors = ['red', 'green', 'blue'];
+    
+    let [primary, ,tertiary]=colors;
+
+    document.write(`primary = ${primary}<br> tertiary = ${tertiary}`);
+</script>

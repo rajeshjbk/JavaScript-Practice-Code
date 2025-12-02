@@ -1,0 +1,16 @@
+<!-- 
+ Que 1 :
+---------
+	Write a 'JavaScript' program to store 10 elements in array and print them on a console take the inputs from the user.
+
+-->
+    <script>
+        let n=+prompt("Enter the size of the array: ");
+        const arr=[n];
+        for(let i=0; i<n; i++)
+        {
+            arr[i]=+prompt(`Enter the ${i+1} elements.`);
+
+        }  
+        document.write(`Array values are: ${arr}`);  
+    </script>

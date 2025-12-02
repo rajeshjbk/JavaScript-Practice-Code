@@ -1,0 +1,27 @@
+<!-- 
+Que 5 :
+======
+
+Write a 'JavaScript' program to calculate the factorial of a given positive integer. 
+The program should prompt the user to enter a number, compute its factorial, and display the result. 
+-> If the user enters a negative number, the program should display an error message: "Invalid input...Please enter a positive integer."
+-> If the input is 0, the program should print Factorial of 0 = 1 because by definition, 0!=1
+-> FORMULA => n!=1×2×3×...×n.
+
+Sample input  : Enter a positive integer: -5
+Sample output : Invalid input...Please enter a positive integer.
+
+Sample input  : Enter a positive integer: 5
+Sample output : Factorial of 5 = 120
+ 
+-->
+<script>
+    let n=+prompt('Enter a number: ');
+    let fact=1,m=n;
+    while(n>0)
+   {
+      fact=fact*n;
+      n--; 
+   }
+   console.log(`Factorial of ${m} = ${fact}`);
+</script>

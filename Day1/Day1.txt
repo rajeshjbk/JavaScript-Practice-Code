@@ -1,0 +1,251 @@
+Q1)
+	Write a javascript program Declare Employee Details(use var) and Print by using console.log() function.
+
+
+		Sample Output
+		---------------
+
+		Name: Vishal Kumar
+	
+		ID: 1024
+	
+		Company: TechNova Pvt. Ltd.
+		
+		Department: Development
+	
+		Role: Java Developer
+	
+		Location: Bangalore
+	
+		Experience: 3 years
+
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------
+Q2)
+	Write a javascript program to Calculate Employee Salary with Bonus and Print by using document.write() function.
+
+	
+	Note : use let to store
+	------------------------
+
+		 baseSalary = 50000;
+	
+		 bonus = 5000;
+
+		 tax = 4000;
+	
+
+		Sample Output
+		---------------
+
+		Name: Neha Singh
+		
+		Employee ID: 3311
+	
+		Designation: Frontend Developer
+
+		Net Salary: 51000
+
+
+----------------------------------------------------------------------------------------------------------------------------------------
+
+Q3)
+	Write a JavaScript program to print following pattern using document.write() and using console.log()
+	
+	Note : Without Using Control Statement
+
+	
+	
+		#      #       
+		# #    # 
+		#  #   # 
+		#   #  # 
+		#    # # 
+		#      # 
+
+
+		# # # # # 	 
+		    #                
+		    #                
+		    #                
+		    #                
+		# # # # #            
+
+
+		# # # # # 
+		    #     
+		    #               
+		    #                
+		    #                
+		    #             
+
+
+
+------------------------------------------------------------------------------------------------------------------------------------------------------
+Q4)
+	Write a JavaScript program to:
+
+		1) Declare and initialize two variables: let yourWallet = 2000 and let friendWallet = 1000
+
+ 		2) Calculate and print the results of:
+
+			Addition
+
+			Subtraction
+
+			Multiplication
+
+			Division
+
+			Modulus (remainder)
+
+		Use appropriate messages when displaying the output so the results make sense in the context.
+
+		
+		Sample Input:
+		----------------
+	 	 yourWallet = 2000;
+	
+		 friendWallet = 1000;
+
+		
+		Sample Output:
+		-----------------
+	
+		You have: ₹2000
+	
+		Your friend has: ₹1000
+
+		Total money together: ₹3000
+
+		Difference in amount: ₹1000
+
+		If multiplied: ₹2000000
+	
+		You have 2 times more money than your friend
+	
+		Leftover if you share your money equally in ₹1000 chunks: ₹0
+---------------------------------------------------------------------------------------------------------------------------------------
+
+
+
+Q5)
+	Write a javascript program to Update Employee Location and Experience. [input by prompting the user]
+
+		
+	      Sample Input
+	      ---------------
+
+		empName = "Riya Sharma";
+	
+		empId = 2051;
+	
+		empCompany = "SoftPro Inc.";
+
+	       	empDept = "UI/UX";
+	
+		empDesignation = "Designer";
+	
+		empLocation = "Delhi";
+	
+		empExperience = 2;
+
+
+	Modify location & Experience 
+
+		Enter Location : Mumbai
+	
+		Enter Experience : 3
+	
+
+
+		Sample Output
+		---------------
+
+		empName = "Riya Sharma";
+	
+		empId = 2051;
+	
+		empCompany = "SoftPro Inc.";
+
+	       	empDept = "UI/UX";
+	
+		empDesignation = "Designer";
+	
+		empLocation = "Mumbai";
+	
+		empExperience = 3;
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+
+
+
+Q6)
+	Write a javascript program to Combine String Variables to Print Full Information. [input by prompting the user]
+
+
+	Input
+	------
+	 firstName = "Aditya";
+	 lastName = "Raj";
+	 id = 1111;
+	 company = "BrightSoft Pvt. Ltd.";
+	 dept = "R&D";
+	 location = "Hyderabad";
+
+
+	Sample Output
+	---------------
+	Full Name: Aditya Raj
+
+	Employee ID: 1111
+
+	Company: BrightSoft Pvt. Ltd.
+
+	Department: R&D
+
+	Location: Hyderabad
+
+
+------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Q7)
+	You’re buying items from an online store. Each item has a price and quantity. You want to calculate the subtotal, apply a discount, and add tax.
+
+	
+	Use const to store
+	------------------
+	taxRate = 8% 
+
+	discountRate = 15% 
+
+
+	Use let for price and quantity
+	---------------------------------
+	item1Price = 100, item1Qty = 2;
+
+	item2Price = 350, item2Qty = 3;	
+
+
+
+	Sample Output
+	---------------
+	Subtotal: ₹1250
+
+	Discount (15%): ₹187.5
+
+	Tax (8%): ₹85
+
+	Final Total: ₹1147.5
+
+
+
+
+
+
+
+
+

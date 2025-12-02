@@ -1,0 +1,48 @@
+<!-- 
+ Que 1
+------
+	Creating a Basic Car Object
+
+	Scenario: Imagine you're designing a car showroom application where users can browse different cars. You need to create a way to represent each car with its brand, model, and 	manufacturing year so that it can be displayed to users.
+
+	-> create a constructor function carShowroom()
+		-> parameters : brand, model, year
+	-> create the objects of the constructor function by initializing different values.
+	-> print all objects on the console.
+-->
+<script>
+// Constructor function for CarShowroom
+function CarShowroom(brand, bmodel, byear) {
+    this.brand = brand;
+    this.model = bmodel;
+    this.year = byear;
+    
+    // Method to display car information
+    this.displayInfo = function() {
+        return `${this.year} ${this.brand} ${this.model}`;
+    };
+}
+
+// Creating car objects
+const car1 = new CarShowroom("Toyota", "Camry", 2022);
+const car2 = new CarShowroom("Honda", "Civic", 2023);
+const car3 = new CarShowroom("Ford", "Mustang", 2021);
+const car4 = new CarShowroom("Tesla", "Model S", 2023);
+const car5 = new CarShowroom("BMW", "X5", 2022);
+
+// Printing all objects to the console
+console.log("Car Showroom Inventory:");
+console.log("1.", car1.displayInfo());
+console.log("2.", car2.displayInfo());
+console.log("3.", car3.displayInfo());
+console.log("4.", car4.displayInfo());
+console.log("5.", car5.displayInfo());
+
+// Alternatively, you can log the objects directly to see all properties
+console.log("\nDetailed car objects:");
+console.log(car1);
+console.log(car2);
+console.log(car3);
+console.log(car4);
+console.log(car5);
+</script>

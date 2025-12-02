@@ -1,0 +1,19 @@
+<!-- 
+Que 1:
+--------
+
+You have two variables, a and b, with values 5 and 10 respectively. Swap their values without using a temporary variable (Using the destructuring).
+
+Sample input :
+		Values before swapping : a = 5 and b = 10.
+sample output : 
+		Values after swapping : a = 10 and b = 5. 
+-->
+
+<script>
+    let a=5,b=10;
+    document.writeln(`Before swap a = ${a} and b = ${b}<br>`);
+    //destructuring swap
+    [a,b]=[b,a];
+    document.writeln(`After swap a = ${a} and b = ${b}<br>`);
+</script>

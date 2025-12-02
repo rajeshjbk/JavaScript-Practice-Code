@@ -1,0 +1,13 @@
+<!-- 
+Que 10 :  Write a 'JavaScript' program to find next multiple of 10 of given 2 digit value only.
+ Sample input : let a = 34;
+
+Sample Output : 40
+
+Note : Use Math.floor() function for division.    
+-->
+<script>
+  let num = parseInt(prompt("Enter a two digit number."));
+  let nextMultiple = num - (num % 10) + 10;
+  console.log(nextMultiple);
+</script>

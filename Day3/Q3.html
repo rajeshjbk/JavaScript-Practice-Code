@@ -1,0 +1,20 @@
+<!-- 
+Que 3 : Write a 'JavaScript' program to check and print the Maximum number among three numbers
+        without using ternary operator, control statements and predefined methods.
+--------
+
+Sample input : let a = 10 , b = 200, c = 134;
+Sample Output : MAX = 200
+
+Note : only use operators to solve the question and Take the input from the user using prompt() function..
+ 
+-->
+<script>
+    let a= +(prompt("Enter first number."));
+    let b= +(prompt("Enter second number."));
+    let c= +(prompt("Enter third number."));
+
+    a>b && b>c && console.log(`MAX = ${a}`) ||
+     b>c && b>a && console.log(`MAX = ${b}`) || 
+     c>a && c>b && console.log(`MAX = ${c}`) 
+</script>

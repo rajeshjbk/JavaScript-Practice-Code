@@ -1,0 +1,112 @@
+<!-- 
+ Que 3 :
+=======
+	Write a 'JavaScript' program to find all the Armstrong numbers in between 100 to 10000 by using function. 
+
+
+	-> create power(n, n1) function
+		-> parameters : number
+		-> return type : number
+
+		-> in this function parameter it will accept the single digit of the number and a number.
+		-> this function finds the power of the number raise to the total digits of the given number, call calculateDigits() function 
+           inside this function to get the count of  digits present in a number and according to that it will return the power of the single digit.
+	
+	-> create isArmstrong(n, n1) function
+		-> parameters : number
+		-> return type : Boolean
+
+		-> in this function parameter it will accept the given number and the sum of the digits from the printNumber() function it will compare the given number with sum of digits 		   and returns true if both are equal otherwise returns false.
+		-> this function checks whether the number is Armstrong or not and return true if the number is Armstrong otherwise it returns false.
+
+	-> create calculateDigits(n) function
+		-> parameter : number
+		-> return type : number
+
+		-> in this function parameter it will accept the given number and return the count of the digits present in the number, 
+           call this function inside the power() function to get the count of the digits present in the number and 
+           calculate the power of the number raised to count of the digits returned by the function.
+		-> this function calculates and returns the number of digits of given number.
+
+
+	-> create printNumber(start, end) function
+		-> parameters : number
+		-> no return
+
+		-> this will be the main function which accepts the range of the numbers and inside this function you have to call power() function and isArmstrong() function according to your logic.
+		-> inside this function call the power() function by passing the original number and the single digit of the number to find the power of the number and digit count.
+		-> after storing the power() function returned value in a sum variable pass that value and the number to isArmstrong() function for comparison.
+
+	 
+
+	Sample input : n1 = 1 and n2 = 10000
+
+	Sample output : 
+
+		Armstrong numbers between 100 and 10000 are:
+
+		153
+
+		370
+
+		371
+
+		407
+
+		1634
+
+		8208
+
+		9474
+
+-->
+<script>
+    function numberOfDigits(n)
+    {
+        let count=0;
+       while(n>0)
+       {
+         count++;
+         n=Math.floor(n/10);
+       }
+       return count;
+    }
+    function power(num, digits)
+    {
+        let pow=1;
+        while(digits>0)
+       {
+          pow*=num;
+          digits--;
+       }
+       return pow;
+    }
+    function isArmstrong(n, sum)
+    {
+       if(n===sum)
+         return true;
+       else
+         return false;  
+    }
+
+    function printArmstrongNumber(start, end)
+    {
+        for(let i=start; i<=end; i++)
+       { 
+          
+           let j=i,sum=0;
+           while(j>0)
+           {
+              let rem=j%10;
+              sum+=power(rem,numberOfDigits(i));
+              j=Math.floor(j/10);
+           }
+           if(isArmstrong(i,sum))
+              document.write(`${i}<br>`);
+       }
+    }
+    
+    let num1=+prompt('Enter first number: ');
+    let num2=+prompt('Enter second number: ');
+    printArmstrongNumber(num1,num2);
+</script>        

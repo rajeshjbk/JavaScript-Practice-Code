@@ -1,0 +1,23 @@
+<!-- 
+Que 4:
+-------
+
+	Combine two arrays into one using destructuring and the spread operator.
+	- combine both arrays into a single array.
+
+Sample input : 
+		const arr1 = [1, 2];
+		const arr2 = [3, 4];
+sample output :
+		combined = [1, 2, 3, 4];
+ 
+-->
+
+<script>
+    const arr1 = [1, 2];
+	const arr2 = [3, 4];
+    
+    const combined =[...arr1, ...arr2];  //merge
+    
+    document.write(`combined = ${combined}`);
+</script>

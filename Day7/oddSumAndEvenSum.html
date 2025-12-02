@@ -1,0 +1,46 @@
+<!-- 
+Que 2 :
+=======
+
+Write a 'JavaScript' program that reads a positive integer N from the user and calculates the sum of even and odd numbers between 1 and N using a while loop. 
+The program should print the sum of even numbers and the sum of odd numbers.
+
+NOTE : If user entered negative input then print "Invalid Input" message.
+
+
+Example_1 :
+
+Sample input  : N = -10;
+
+Sample output : Invalid Input
+
+---------------------
+
+Example_2 :
+
+Sample input  : N = 10;
+
+Sample output : even sum => 30 
+                odd sum  => 25
+ 
+-->
+
+<script>
+    let n = +prompt("Enter a number:");
+    if (n > 0) 
+    {
+      let i=1,oddSum=0,evenSum=0;
+      while(i<=n)
+      {
+        if(i%2===0)
+           evenSum+=i;
+        else
+           oddSum+=i;
+        i++;
+      }  
+      console.log(`Even sum = ${evenSum}`);
+      console.log(`Odd sum = ${oddSum}`);
+
+    } 
+    else console.log("Invalid Input");
+</script>

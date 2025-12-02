@@ -1,0 +1,59 @@
+<!-- 
+ Q4) Write a JavaScript program to:
+
+		1) Declare and initialize two variables: let yourWallet = 2000 and let friendWallet = 1000
+
+ 		2) Calculate and print the results of:
+
+			Addition
+
+			Subtraction
+
+			Multiplication
+
+			Division
+
+			Modulus (remainder)
+
+		Use appropriate messages when displaying the output so the results make sense in the context.
+
+		
+		Sample Input:
+		----------------
+	 	 yourWallet = 2000;
+	
+		 friendWallet = 1000;
+
+		
+		Sample Output:
+		-----------------
+	
+		You have: ₹2000
+	
+		Your friend has: ₹1000
+
+		Total money together: ₹3000
+
+		Difference in amount: ₹1000
+
+		If multiplied: ₹2000000
+	
+		You have 2 times more money than your friend
+	
+		Leftover if you share your money equally in ₹1000 chunks: ₹0
+
+-->
+
+<script>
+    let yourWallet = 2000 ,friendWallet = 1000;
+    console.log(`You have: ₹${yourWallet}\n`);  //₹ <== ctrl + shift + 4
+    console.log(`Your friend has: ₹${friendWallet}\n`);
+    console.log(`Total money together: ₹${yourWallet+friendWallet}\n`);
+    console.log(`Difference in amount: ₹${yourWallet-friendWallet}\n`);
+    console.log(`If multiplied: ₹${yourWallet*friendWallet}\n`);
+    console.log("You have ",yourWallet/friendWallet,"times more money than your friend",'\n');
+    console.log("Leftover if you share your money equally in ₹",yourWallet/2,'chunks: ₹',yourWallet%2);
+    
+    
+    
+</script>

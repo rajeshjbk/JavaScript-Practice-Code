@@ -1,0 +1,21 @@
+<!-- 
+Que 3:
+-------
+
+Extract the first two elements of an array into variables and the rest into another array (using the rest operator and destructuring).
+
+sample input :
+		const numbers = [1, 2, 3, 4, 5];
+
+sample output : 
+		first = 1;
+		second = 2;
+		rest = [3, 4, 5];
+ 
+-->
+
+<script>
+    const numbers = [1, 2, 3, 4, 5];
+    const [first,second, ...rest]=numbers;
+    document.write(`first = ${first}<br> second = ${second}<br> rest = ${rest}`)
+</script>

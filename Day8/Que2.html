@@ -1,0 +1,27 @@
+<!-- 
+ Ques 2 :
+-------
+
+Write a JavaScript program to count the number of words in a given string. Words are separated by spaces.
+
+Test Case 1:
+Input: "Hello, world!"
+Output: Number of words: 2
+
+Test Case 2:
+Input: "This is a test string."
+Output: Number of words: 5
+-->
+<script>
+   //  let str = prompt("Enter a string.");
+    let str="This is a test string.";
+    let c=1;
+    for(let i=0; i<=str.length;i++)
+    {    
+       if(str[i]===' ' && str[i+1]!==' ')
+          c++;
+    }
+    if(str[0]=== ' ' || str.length === 0)
+       c--;
+    document.write(`Number of words: ${c}`);
+</script>

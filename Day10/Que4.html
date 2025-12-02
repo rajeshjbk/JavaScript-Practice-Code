@@ -1,0 +1,28 @@
+<!-- 
+Que 4 :
+--------
+	Write a 'JavaScript' program to print Sum of All array elements using predefined method.
+
+	- Define the numbers array by taking the input from the user using the prompt() function by typecasting into number using parseInt().
+	- using the reduce() method add the elements of the array into one variable.
+
+	sample input : 
+		let numberArr = [1,2,3,4,5,6,7,8,9]
+	sample output :
+		sum = 45  
+-->
+
+<script>
+    let numberArr = [1,2,3,4,5,6,7,8,9]
+
+    //By using expression function
+
+	// let sum=numberArr.reduce(function(preVal,curVal){
+	// 	return preVal+curVal;
+	// });
+
+    //By using arrow function
+	let sum=numberArr.reduce((preVal,curVal)=>preVal+curVal);
+    
+	document.write(`Sum = ${sum}`);
+</script>

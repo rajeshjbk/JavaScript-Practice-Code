@@ -1,0 +1,21 @@
+<!-- 
+Que 7 :  Write a 'JavaScript' program to swap any two integer number using third variable 
+         and print the output on the console.
+Sample input : let a = 10 , b = 20 ;
+
+Sample Output : Before Swapping : a = 10 , b = 20
+                After Swapping  : a = 20 , b = 10
+
+-->
+
+<script>
+    let a=parseInt(prompt("Enter first number."));
+    let b=parseInt(prompt("Enter second number."));
+    console.log("Before Swapping : a = ",a ,',',"b = ",b);
+     
+    let temp=a;
+    a=b;
+    b=temp;
+    console.log("After Swapping : a = ",a ,',',"b = ",b);
+
+</script>

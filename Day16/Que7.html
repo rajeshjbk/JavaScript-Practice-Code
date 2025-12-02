@@ -1,0 +1,160 @@
+<!-- 
+que 7 :
+---------
+
+Live Character Counter
+
+Build a Character Counter where:
+
+	-> Users type into a textarea.
+	-> The app displays the number of characters typed and the maximum allowed.
+	-> Highlight the text area when the character count is near the limit.
+
+-> Using input events to detect changes in real-time.
+-> Dynamically updating DOM elements.
+-> Adding conditional styles for warnings.
+ 
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Character Counter</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #f5f7fa;
+        }
+        .counter-container {
+            width: 100%;
+            max-width: 600px;
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 1.5rem;
+        }
+        textarea {
+            width: 100%;
+            min-height: 150px;
+            padding: 1rem;
+            border: 2px solid #ddd;
+            border-radius: 6px;
+            font-family: inherit;
+            font-size: 1rem;
+            resize: vertical;
+            transition: border-color 0.3s, box-shadow 0.3s;
+        }
+        textarea:focus {
+            outline: none;
+            border-color: #3498db;
+            box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+        }
+        .warning {
+            border-color: #f39c12;
+            box-shadow: 0 0 0 3px rgba(243, 156, 18, 0.2);
+        }
+        .danger {
+            border-color: #e74c3c;
+            box-shadow: 0 0 0 3px rgba(231, 76, 60, 0.2);
+        }
+        .counter {
+            text-align: right;
+            margin-top: 0.5rem;
+            font-size: 0.9rem;
+            color: #7f8c8d;
+        }
+        .warning-text {
+            color: #f39c12;
+        }
+        .danger-text {
+            color: #e74c3c;
+            font-weight: bold;
+        }
+        .progress-bar {
+            height: 5px;
+            background-color: #ecf0f1;
+            border-radius: 3px;
+            margin-top: 0.5rem;
+            overflow: hidden;
+        }
+        .progress {
+            height: 100%;
+            background-color: #3498db;
+            width: 0%;
+            transition: width 0.3s, background-color 0.3s;
+        }
+        .progress-warning {
+            background-color: #f39c12;
+        }
+        .progress-danger {
+            background-color: #e74c3c;
+        }
+    </style>
+</head>
+<body>
+    <div class="counter-container">
+        <h1>Live Character Counter</h1>
+        <textarea id="textInput" placeholder="Type your text here..." maxlength="200"></textarea>
+        <div class="progress-bar">
+            <div class="progress" id="progressBar"></div>
+        </div>
+        <div class="counter" id="charCounter">0/200 characters</div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const textInput = document.getElementById('textInput');
+            const charCounter = document.getElementById('charCounter');
+            const progressBar = document.getElementById('progressBar');
+            const maxLength = textInput.maxLength;
+            
+            // Update counter on page load
+            updateCounter();
+            
+            // Add event listener for input changes
+            textInput.addEventListener('input', updateCounter);
+            
+            function updateCounter() {
+                const currentLength = textInput.value.length;
+                const remaining = maxLength - currentLength;
+                const percentage = (currentLength / maxLength) * 100;
+                
+                // Update counter display
+                charCounter.textContent = `${currentLength}/${maxLength} characters`;
+                
+                // Update progress bar
+                progressBar.style.width = `${percentage}%`;
+                
+                // Remove all classes first
+                textInput.classList.remove('warning', 'danger');
+                charCounter.classList.remove('warning-text', 'danger-text');
+                progressBar.classList.remove('progress-warning', 'progress-danger');
+                
+                // Apply warning/danger styles based on remaining characters
+                if (remaining <= 10 && remaining > 0) {
+                    // Warning state (10 or fewer characters remaining)
+                    textInput.classList.add('warning');
+                    charCounter.classList.add('warning-text');
+                    progressBar.classList.add('progress-warning');
+                } else if (remaining <= 0) {
+                    // Danger state (limit reached)
+                    textInput.classList.add('danger');
+                    charCounter.classList.add('danger-text');
+                    progressBar.classList.add('progress-danger');
+                }
+            }
+        });
+    </script>
+</body>
+</html>

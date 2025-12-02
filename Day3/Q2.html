@@ -1,0 +1,20 @@
+<!-- 
+ Que 2 : Write a 'JavaScript' program to check and print the Maximum number among two numbers without using ternary operator,
+  control statements and predefined methods.
+--------
+
+Sample input : let a = 10 , b = 20
+Sample Output : MAX = 20
+
+Note : Don't use any control statement or predefined methods only use operators 
+and Take the input from the user using prompt() function..         
+                      
+-->
+<script>
+    let a= +(prompt("Enter first number."));
+    let b= +(prompt("Enter second number."));
+
+    a>b && console.log(`MAX = ${a}`) ||
+     a<b && console.log(`MAX = ${b}`) ||
+      a===b && console.log(`Both are equal.`)
+</script>

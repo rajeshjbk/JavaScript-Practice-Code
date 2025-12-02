@@ -1,0 +1,49 @@
+<!-- 
+Que 5
+------
+
+	Creating a Planet Object
+
+	If you're creating an astronomy app, each planet needs properties like name, size, and distance from the sun. This helps in organizing and presenting information about 	different planets in the solar system.
+
+	-> create a constructor function planets()
+		-> parameters : name, size, distance
+	-> create the 4 objects of the constructor function by initializing different values.
+	-> print all objects on the console.
+ 
+-->
+<script>
+  // Constructor function for Planets
+  function Planet(name, size, distanceFromSun) {
+    this.name = name;
+    this.size = size; // in km (diameter)
+    this.distanceFromSun = distanceFromSun; // in million km
+
+    // Method to display planet information
+    this.displayInfo = function () {
+      return `${
+        this.name
+      } | Size: ${this.size.toLocaleString()} km diameter | Distance from Sun: ${this.distanceFromSun.toLocaleString()} million km`;
+    };
+  }
+
+  // Creating 4 planet objects
+  const planet1 = new Planet("Earth", 12742, 149.6);
+  const planet2 = new Planet("Mars", 6779, 227.9);
+  const planet3 = new Planet("Jupiter", 139820, 778.3);
+  const planet4 = new Planet("Saturn", 116460, 1427);
+
+  // Printing all objects to the console
+  console.log("Planetary Information:");
+  console.log("1.", planet1.displayInfo());
+  console.log("2.", planet2.displayInfo());
+  console.log("3.", planet3.displayInfo());
+  console.log("4.", planet4.displayInfo());
+
+  // Displaying the raw objects
+  console.log("\nComplete Planet Objects:");
+  console.log(planet1);
+  console.log(planet2);
+  console.log(planet3);
+  console.log(planet4);
+</script>

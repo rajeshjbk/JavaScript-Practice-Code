@@ -1,0 +1,43 @@
+<!-- 
+que 4 :
+--------
+	Write a 'JavaScript' program to print the employee information using get function.
+
+	Explanation : 
+		-> create an object named EmployeeDetails = {}
+		-> store the employee details like Name, Address, Designation, salary, getName()(functional expression returns employee name)
+		-> update the designation and salary of the employee
+		-> print the updated data in console.
+
+	Sample input : 
+		-> Enter the name of the employee : john
+		-> Enter address : Hyderabad
+		-> Enter designation : Developer
+		-> Enter salary : 20000
+	
+	Expected Output : 
+		Employee Name : john
+ 
+-->
+
+<script>
+
+    // const EmployeeDetails={};
+    const EmployeeDetails={
+        employeeName:'john',
+        address:'Hyderabad',
+        designation:'Developer',
+        salary:'20000',
+        getName:function(){
+		    return EmployeeDetails.employeeName;
+	   }
+    } ;
+
+    // EmployeeDetails.employeeName=prompt('Enter the name of the employee : ');
+    // EmployeeDetails.address=prompt('Enter address : ');
+    // EmployeeDetails.designation=prompt('Enter designation : ');
+    // EmployeeDetails.salary=+prompt('Enter Salary : ');
+
+    console.log(`Employee name: ${EmployeeDetails.getName()}`);
+   
+</script>

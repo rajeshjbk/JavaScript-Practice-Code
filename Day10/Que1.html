@@ -1,0 +1,40 @@
+<!-- 
+ Que 1 : 
+--------
+	write a 'JavaScript' program to Sort the array [45, 3, 25, 78, 12] in ascending and descending order using predefined method.
+
+		- Define an array by taking the elements from the user using the prompt() function and parseInt() to typecast.
+		- use the sort() method to sort the array.
+		- after sorting the array print the array using the for...of loop.
+
+	Sample Input :
+			let numbers = [45, 3, 25, 78, 12];
+	Sample output :
+			Ascending Order: [3, 12, 25, 45, 78]
+			Descending Order: [78, 45, 25, 12, 3] 
+
+-->
+
+<script>
+  let numbers = [45, 3, 25, 78, 12];
+
+  // let ascending=numbers.sort(function(i,j){
+  //     return i-j;
+  // });
+  let ascending = numbers.sort((i, j) => i - j );
+
+//   for(let ele of ascending)
+//        document.write(`${ele} `);
+   document.write(`Ascending Order: ${ascending} <br>`);
+
+   
+//   let descending = numbers.sort(function (i, j) {
+//     return j - i;
+//   });
+   let descending = numbers.sort((i, j)=> j - i);
+
+//    for(let ele of descending)
+//        document.write(`${ele} `);
+
+   document.write(`Descending Order: ${descending} `);
+</script>

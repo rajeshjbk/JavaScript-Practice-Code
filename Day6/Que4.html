@@ -1,0 +1,45 @@
+<!-- 
+ Que 4 : Write a JavaScript program to input marks of five subjects Physics, Chemistry, Biology, Mathematics and Computer. Calculate percentage and grade according to following:
+--------
+
+Percentage >= 90% : Grade A
+Percentage >= 80% : Grade B
+Percentage >= 70% : Grade C
+Percentage >= 60% : Grade D
+Percentage >= 40% : Grade E
+Percentage < 40% : Grade F
+
+Note : take the user input using the prompt() function.
+-->
+<script>
+    let phy=+prompt('Enter Physics marks:');
+    let che=+prompt("Enter Chemistry marks: ");
+    let bio=+prompt("Enter Biology marks: ");
+    let math=+prompt("Enter Mathematics marks: ");
+    let com=+prompt("Enter Computer marks: ");
+
+    let total=phy+che+bio+math+com;
+    let percentage=(total/500)*100;
+
+    switch(percentage)
+    {
+        case percentage>89:
+             console.log("Grade A"); 
+             break;
+        case percentage>79:
+             console.log("Grade B"); 
+             break;
+        case percentage>69:
+             console.log("Grade C"); 
+             break;
+        case percentage>59:
+             console.log("Grade D"); 
+             break;
+        case percentage>39:
+             console.log("Grade E"); 
+             break;   
+        default:
+            console.log("Grade F");            
+    }
+
+</script>

@@ -1,0 +1,158 @@
+1. What is JavaScript?
+Answer: a) JavaScript is a scripting language used to make the website interactive
+
+
+2. Which of the following is correct about JavaScript?
+Answer: a) JavaScript is an Object-Based language
+
+
+3. Why JavaScript Engine is needed?
+Answer: c) Interpreting the JavaScript
+
+
+4. Which of the following is not a framework?
+Answer: b) JavaScript
+
+
+5. Which company developed JavaScript?
+Answer: B) Netscape
+
+
+6. In what year was JavaScript created?
+Answer: B) 1995
+
+
+7. What type of language is JavaScript?
+Answer: D) All of the above
+
+
+8. Where is JavaScript primarily executed?
+Answer: B) Client-side
+
+
+9. What keyword is used to declare variables in JavaScript?
+Answer: D) All of the above
+
+
+10. Which of the following is NOT a valid JavaScript variable name?
+Answer: B) 1Variable
+
+
+11. What is the default value of an uninitialized variable?
+Answer: B) undefined
+
+
+12. Can you reassign values to variables declared with const?
+Answer: B) No
+
+
+13. Which is NOT a feature of JavaScript?
+Answer: C) Back-end-only
+
+
+14. What file extension is used for JavaScript files?
+Answer: B) .js
+
+
+15. JavaScript code is written within:
+Answer: A) <script> tags
+
+
+16. Which statement is true about let in JavaScript?
+Answer: A) Variables declared with let are block-scoped
+
+
+17. What is a “constant” in JavaScript?
+Answer: B) A variable that cannot change
+
+
+18. What happens when you try to redeclare a variable declared with let?
+Answer: B) Throws a syntax error
+
+
+19. What is the main difference between let and var?
+Answer: A) let is block-scoped, var is function-scoped
+
+
+20. What value is assigned to a declared but uninitialized variable?
+Answer: C) undefined
+
+
+21. How do you create a multi-word variable name?
+Answer: D) Both B and C
+
+
+22. What will happen if you declare a variable with var inside a block?
+Answer: B) It will be function-scoped
+
+
+23. Which operator checks if two values are NOT equal?
+Answer: A) !==
+
+
+24. What does the typeof operator return?
+Answer: A) The data type of a variable
+
+
+25. What is the result of 10 === '10'?
+Answer: B) false
+
+
+26. Which of the following is true about JavaScript?
+Answer: B) It is a case-sensitive language
+
+
+27. What is ECMAScript?
+Answer: B) A set of specifications that JavaScript follows
+
+
+28. Which browsers were the first to support JavaScript?
+Answer: C) Netscape Navigator
+
+
+29. How do you write a single-line comment in JavaScript?
+Answer: C) // comment
+
+
+30. How do you include an external JavaScript file in your HTML?
+Answer: A) <script src="file.js"></script>
+
+
+31. JavaScript is a ____-level programming language.
+Answer: C) High
+
+
+32. Which built-in function is used to display messages in the browser console?
+Answer: C) console.log()
+
+
+33. Which of the following is NOT a type in JavaScript?
+Answer: C) integer
+
+
+34. JavaScript is a ______ programming language.
+Answer: B) Interpreted
+
+
+35. What is the purpose of alert() in JavaScript?
+Answer: B) Displays a message in a pop-up box
+
+
+36. What is the correct syntax to write "Hello, World!" in an alert box?
+Answer: A) alert("Hello, World!");
+
+
+37. Which of the following correctly explains "dynamic typing" in JavaScript?
+Answer: B) Variables can hold multiple types of values during execution
+
+
+38. Which of the following is NOT a valid JavaScript keyword?
+Answer: D) print
+
+
+39. What is the result of typeof null in JavaScript?
+Answer: B) "object"
+
+
+40. What does NaN mean in JavaScript?
+Answer: A) Not a Number

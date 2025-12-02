@@ -1,0 +1,47 @@
+<!-- 
+ Que 4
+------
+
+	Creating an Employee Object
+
+	 In an employee management system, each employee should have a name, role, and salary. This helps in managing the workforce, keeping track of their roles, and handling 	payroll.
+
+	-> create a constructor function empDetails()
+		-> parameters : name, role, salary
+	-> create the 4 objects of the constructor function by initializing different values.
+	-> print all objects on the console.
+-->
+<script>
+  //Constructor function for employee details
+  function EmpDetails(name, role, salary) {
+    this.name = name;
+    this.role = role;
+    this.salary = salary;
+
+    // Method to display employee information
+    this.displayInfo = function () {
+      return `${this.name} - ${this.role} (Salary: ₹${this.salary.toLocaleString("en-IN")})`;
+    };
+  }
+
+  // Creating 4 employee objects with Indian salary formats
+  const employee1 = new EmpDetails("Rajesh Kumar", "Software Engineer", 850000);
+  const employee2 = new EmpDetails("Priya Sharma", "HR Manager", 650000);
+  const employee3 = new EmpDetails("Amit Patel", "Sales Executive", 550000);
+  const employee4 = new EmpDetails("Neha Gupta", "Product Manager", 950000);
+
+  // Printing all objects to the console
+  console.log("Employee Records:");
+  console.log("1.", employee1.displayInfo());
+  console.log("2.", employee2.displayInfo());
+  console.log("3.", employee3.displayInfo());
+  console.log("4.", employee4.displayInfo());
+
+  // Displaying the raw objects
+  console.log("\nComplete Employee Objects:");
+  console.log(employee1);
+  console.log(employee2);
+  console.log(employee3);
+  console.log(employee4);
+
+</script>

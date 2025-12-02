@@ -1,0 +1,68 @@
+Que 1
+------
+	Creating a Basic Car Object
+
+	Scenario: Imagine you're designing a car showroom application where users can browse different cars. You need to create a way to represent each car with its brand, model, and 	manufacturing year so that it can be displayed to users.
+
+	-> create a constructor function carShowroom()
+		-> parameters : brand, model, year
+	-> create the objects of the constructor function by initializing different values.
+	-> print all objects on the console.
+
+====================================================================================================================
+
+Que 2
+------
+	Creating a Book Object
+
+	 You're creating a digital library system. Each book in the library needs to be represented by its title, author, and the year it was published. This helps in organizing and 	displaying the books to users.
+
+	-> create a constructor function digitalLibrary()
+		-> parameters : title, author, year
+	-> create the objects of the constructor function by initializing different values.
+	-> print all objects on the console.
+
+====================================================================================================================
+
+Que 3
+------
+	Creating a Student Object
+
+	 You're developing a student management system for a school. Each student has specific properties like name, age, and grade. These properties are useful for maintaining 	records and tracking student information.
+
+	-> create a constructor function studentRecords()
+		-> parameters : name, age, grade
+	-> create the 4 objects of the constructor function by initializing different values.
+	-> print all objects on the console.
+====================================================================================================================
+
+
+Que 4
+------
+
+	Creating an Employee Object
+
+	 In an employee management system, each employee should have a name, role, and salary. This helps in managing the workforce, keeping track of their roles, and handling 	payroll.
+
+	-> create a constructor function empDetails()
+		-> parameters : name, role, salary
+	-> create the 4 objects of the constructor function by initializing different values.
+	-> print all objects on the console.
+====================================================================================================================
+
+
+Que 5
+------
+
+	Creating a Planet Object
+
+	If you're creating an astronomy app, each planet needs properties like name, size, and distance from the sun. This helps in organizing and presenting information about 	different planets in the solar system.
+
+	-> create a constructor function planets()
+		-> parameters : name, size, distance
+	-> create the 4 objects of the constructor function by initializing different values.
+	-> print all objects on the console.
+
+====================================================================================================================
+
+

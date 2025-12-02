@@ -1,0 +1,47 @@
+<!-- 
+Que 3 :
+---------
+	Write a 'JavaScript' program to update the employee information stored in objects.
+
+	Explanation : 
+		-> create an object named EmployeeDetails = {}
+		-> store the employee details like Name, Address, Designation, salary 
+		-> update the designation and salary of the employee
+		-> print the updated data in console.
+
+	Sample input : 
+		-> Enter the name of the employee : john
+		-> Enter address : Hyderabad
+		-> Enter designation : Developer
+		-> Enter salary : 20000
+	
+	Expected Output : 
+		Employee Name : john
+		Address : Hyderabad
+		Designation : software engineer
+		Salary : 30000
+ 
+-->
+
+<script>
+    const EmployeeDetails={} ;
+
+    EmployeeDetails.employeeName=prompt('Enter the name of the employee : ');
+    EmployeeDetails.address=prompt('Enter address : ');
+    EmployeeDetails.designation=prompt('Enter designation : ');
+    EmployeeDetails.salary=+prompt('Enter Salary : ');
+
+    console.log(`Employee Name : ${EmployeeDetails.employeeName}`);
+    console.log(`Address : ${EmployeeDetails.address}`);
+    console.log(`Designation : ${EmployeeDetails.designation}`);
+    console.log(`Salary : ${EmployeeDetails.salary}`);
+    
+    EmployeeDetails.designation='Software Developer';
+    EmployeeDetails.salary=30000;
+
+    console.log(`Employee Name : ${EmployeeDetails.employeeName}`);
+    console.log(`Address : ${EmployeeDetails.address}`);
+    console.log(`Designation : ${EmployeeDetails.designation}`);
+    console.log(`Salary : ${EmployeeDetails.salary}`);
+    
+</script>

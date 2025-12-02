@@ -1,0 +1,116 @@
+<!-- 
+Que 4 :
+-------
+
+Color Changer
+
+Description: Create a page where users can change the background color by clicking buttons.
+
+Requirements:
+
+A set of buttons, each with a different color.
+
+When a button is clicked, the background color of the page should change to that color.
+ 
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Changer</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            transition: background-color 0.5s ease;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 30px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+        .color-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            max-width: 500px;
+        }
+        .color-btn {
+            width: 80px;
+            height: 80px;
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .color-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+        }
+        .color-btn:active {
+            transform: scale(0.95);
+        }
+        .current-color {
+            margin-top: 30px;
+            padding: 10px 20px;
+            background-color: rgba(255, 255, 255, 0.8);
+            border-radius: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>Click a Color to Change Background</h1>
+    <div class="color-buttons">
+        <button class="color-btn" style="background-color: #ff5733;" onclick="changeColor('#ff5733')"></button>
+        <button class="color-btn" style="background-color: #33ff57;" onclick="changeColor('#33ff57')"></button>
+        <button class="color-btn" style="background-color: #3357ff;" onclick="changeColor('#3357ff')"></button>
+        <button class="color-btn" style="background-color: #f033ff;" onclick="changeColor('#f033ff')"></button>
+        <button class="color-btn" style="background-color: #ff33f0;" onclick="changeColor('#ff33f0')"></button>
+        <button class="color-btn" style="background-color: #33fff0;" onclick="changeColor('#33fff0')"></button>
+        <button class="color-btn" style="background-color: #f0ff33;" onclick="changeColor('#f0ff33')"></button>
+        <button class="color-btn" style="background-color: #000000;" onclick="changeColor('#000000')"></button>
+    </div>
+    <div class="current-color" id="currentColor">
+        Current Color: Default
+    </div>
+
+    <script>
+        function changeColor(color) {
+            document.body.style.backgroundColor = color;
+            
+            // Update the current color display
+            const colorNames = {
+                '#ff5733': 'Orange Red',
+                '#33ff57': 'Spring Green',
+                '#3357ff': 'Royal Blue',
+                '#f033ff': 'Electric Purple',
+                '#ff33f0': 'Hot Pink',
+                '#33fff0': 'Turquoise',
+                '#f0ff33': 'Yellow',
+                '#000000': 'Black'
+            };
+            
+            const currentColorElement = document.getElementById('currentColor');
+            currentColorElement.textContent = `Current Color: ${colorNames[color] || color}`;
+            
+            // Change text color for better contrast on dark backgrounds
+            if (color === '#000000') {
+                document.querySelector('h1').style.color = '#ffffff';
+                currentColorElement.style.color = '#ffffff';
+            } else {
+                document.querySelector('h1').style.color = '#333333';
+                currentColorElement.style.color = '#333333';
+            }
+        }
+    </script>
+</body>
+</html>

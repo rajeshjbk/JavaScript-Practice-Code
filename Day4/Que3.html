@@ -1,0 +1,31 @@
+<!-- 
+Que 3 : Write a C program that takes an integer as input and checks if it is a positive, negative, or zero. 
+------- Display the appropriate message as output using the ternary operator.
+    
+
+	Sample Input: 
+      		enter a number: -1
+             
+
+	Sample Output:
+		you entered negative number
+
+
+	Sample Input: 
+             	enter a number: 1
+
+	Sample Output:
+		you entered positive number
+
+	Sample Input: 
+              	enter a number: 0
+
+	Sample Output:
+		you entered zero
+
+Note : Take the input from the user using prompt() function.   
+-->
+<script>
+    let num=+prompt("Enter a number.");
+    console.log(num>0 ? `You entered positive number` : num<0 ? `You entered negative number` : `You entered zero`);
+</script>

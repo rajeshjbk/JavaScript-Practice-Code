@@ -1,0 +1,48 @@
+Que 1:
+--------
+
+You have two variables, a and b, with values 5 and 10 respectively. Swap their values without using a temporary variable (Using the destructuring).
+
+Sample input :
+		Values before swapping : a = 5 and b = 10.
+sample output : 
+		Values after swapping : a = 10 and b = 5.
+
+===========================================================
+
+Que 2:
+-------
+Given an array colors = ['red', 'green', 'blue'], extract the first and third elements into variables primary and tertiary.
+
+sample input : 
+		const colors = ['red', 'green', 'blue'];
+sample output:
+		primary = 'red';
+		tertiary = 'blue';
+==========================================================================
+Que 3:
+-------
+
+Extract the first two elements of an array into variables and the rest into another array (using the rest operator and destructuring).
+
+sample input :
+		const numbers = [1, 2, 3, 4, 5];
+
+sample output : 
+		first = 1;
+		second = 2;
+		rest = [3, 4, 5];
+=================================================================
+
+Que 4:
+-------
+
+	Combine two arrays into one using destructuring and the spread operator.
+	- combine both arrays into a single array.
+
+Sample input : 
+		const arr1 = [1, 2];
+		const arr2 = [3, 4];
+sample output :
+		combined = [1, 2, 3, 4];
+=================================================================

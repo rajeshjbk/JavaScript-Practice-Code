@@ -1,0 +1,188 @@
+<!-- 
+ Que 3 :
+--------
+
+Shopping List
+
+Description: Create a shopping list where users can add and remove items.
+
+Requirements:
+
+An input field to type item names.
+
+An "Add" button that adds the item to the list.
+
+Each list item should have a "Delete" button to remove it from the list.
+
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping List</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        .shopping-container {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+        .input-group {
+            display: flex;
+            margin-bottom: 20px;
+        }
+        #itemInput {
+            flex: 1;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px 0 0 4px;
+            font-size: 16px;
+        }
+        #addButton {
+            padding: 10px 20px;
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            border-radius: 0 4px 4px 0;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s;
+        }
+        #addButton:hover {
+            background-color: #45a049;
+        }
+        #shoppingList {
+            list-style-type: none;
+            padding: 0;
+        }
+        .list-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 15px;
+            background-color: #f5f5f5;
+            margin-bottom: 8px;
+            border-radius: 4px;
+            transition: background-color 0.2s;
+        }
+        .list-item:hover {
+            background-color: #eee;
+        }
+        .delete-btn {
+            background-color: #f44336;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            padding: 5px 10px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .delete-btn:hover {
+            background-color: #d32f2f;
+        }
+        .empty-message {
+            color: #888;
+            text-align: center;
+            padding: 20px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="shopping-container">
+        <h1>Shopping List</h1>
+        <div class="input-group">
+            <input type="text" id="itemInput" placeholder="Enter item name...">
+            <button id="addButton">Add</button>
+        </div>
+        <ul id="shoppingList">
+            <!-- Items will be added here dynamically -->
+        </ul>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const itemInput = document.getElementById('itemInput');
+            const addButton = document.getElementById('addButton');
+            const shoppingList = document.getElementById('shoppingList');
+            
+            // Load items from localStorage if available
+            let items = JSON.parse(localStorage.getItem('shoppingItems')) || [];
+            
+            // Display existing items
+            renderList();
+            
+            // Add item when Add button is clicked
+            addButton.addEventListener('click', addItem);
+            
+            // Add item when Enter key is pressed
+            itemInput.addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') {
+                    addItem();
+                }
+            });
+            
+            function addItem() {
+                const itemName = itemInput.value.trim();
+                
+                if (itemName) {
+                    items.push(itemName);
+                    saveItems();
+                    renderList();
+                    itemInput.value = '';
+                    itemInput.focus();
+                }
+            }
+            
+            function removeItem(index) {
+                items.splice(index, 1);
+                saveItems();
+                renderList();
+            }
+            
+            function renderList() {
+                shoppingList.innerHTML = '';
+                
+                if (items.length === 0) {
+                    shoppingList.innerHTML = '<div class="empty-message">Your shopping list is empty</div>';
+                    return;
+                }
+                
+                items.forEach((item, index) => {
+                    const li = document.createElement('li');
+                    li.className = 'list-item';
+                    
+                    const itemText = document.createElement('span');
+                    itemText.textContent = item;
+                    
+                    const deleteBtn = document.createElement('button');
+                    deleteBtn.className = 'delete-btn';
+                    deleteBtn.textContent = 'Delete';
+                    deleteBtn.onclick = () => removeItem(index);
+                    
+                    li.appendChild(itemText);
+                    li.appendChild(deleteBtn);
+                    
+                    shoppingList.appendChild(li);
+                });
+            }
+            
+            function saveItems() {
+                localStorage.setItem('shoppingItems', JSON.stringify(items));
+            }
+        });
+    </script>
+</body>
+</html>

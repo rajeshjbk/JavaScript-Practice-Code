@@ -1,0 +1,52 @@
+<!-- 
+ Que 2
+------
+	Creating a Book Object
+
+	 You're creating a digital library system. Each book in the library needs to be represented by its title, author, and the year it was published. This helps in organizing and 	displaying the books to users.
+
+	-> create a constructor function digitalLibrary()
+		-> parameters : title, author, year
+	-> create the objects of the constructor function by initializing different values.
+	-> print all objects on the console.
+-->
+<script>
+  // Constructor function for DigitalLibrary
+  function DigitalLibrary(title, author, year) {
+    this.title = title;
+    this.author = author;
+    this.year = year;
+
+    // Method to display book information
+    this.displayInfo = function () {
+      return `"${this.title}" by ${this.author} (${this.year})`;
+    };
+  }
+
+  // Creating book objects
+  const book1 = new DigitalLibrary("To Kill a Mockingbird", "Harper Lee", 1960);
+  const book2 = new DigitalLibrary("1984", "George Orwell", 1949);
+  const book3 = new DigitalLibrary(
+    "The Great Gatsby",
+    "F. Scott Fitzgerald",
+    1925
+  );
+  const book4 = new DigitalLibrary("Pride and Prejudice", "Jane Austen", 1813);
+  const book5 = new DigitalLibrary("The Hobbit", "J.R.R. Tolkien", 1937);
+
+  // Printing all objects to the console
+  console.log("Digital Library Catalog:");
+  console.log("1.", book1.displayInfo());
+  console.log("2.", book2.displayInfo());
+  console.log("3.", book3.displayInfo());
+  console.log("4.", book4.displayInfo());
+  console.log("5.", book5.displayInfo());
+
+  // Displaying the raw objects
+  console.log("\nComplete Book Objects:");
+  console.log(book1);
+  console.log(book2);
+  console.log(book3);
+  console.log(book4);
+  console.log(book5);
+</script>

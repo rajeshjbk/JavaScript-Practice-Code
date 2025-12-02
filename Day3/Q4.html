@@ -1,0 +1,17 @@
+<!-- 
+ Que 4 :  Write a 'JavaScript' program to check and print the Maximum number among three numbers using ternary operator.
+--------
+
+Sample input : let a = 10 , b = 200, c = 134;
+Sample Output : MAX = 200
+
+Note : Take the input from the user using prompt() function. 
+-->
+
+<script>
+    let a= +(prompt("Enter first number."));
+    let b= +(prompt("Enter second number."));
+    let c= +(prompt("Enter third number."));
+
+    console.log(a>b && b>c ? (`MAX = ${a}`) : b>c && b>a?(`MAX = ${b}`):(`MAX = ${c}`))
+</script>

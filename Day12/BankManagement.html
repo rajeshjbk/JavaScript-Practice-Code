@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank Management System</title>
+     
+</head>
+<body>
+  
+<script>
+         let accountNumber=0,amount=0;
+        function createAccount()
+        {
+           accountNumber=+prompt('Enter account number: ');
+           amount=+prompt('Enter amount:');
+           if(amount<0)
+              createAccount();
+           else if(amount<2000)
+           {
+              alert("the initial amount is minimum 2000 ");
+              createAccount();
+           }
+           else
+             alert(`your account is created successfully, your account number is ${accountNumber}`)
+             
+        }
+        function depositeMoney()
+        {
+            let amt=+prompt('Enter amount to deposit.');
+            if(accountNumber!==0)
+           {
+              if(amt>0)
+              {
+                amount+=amt;
+                alert(` Rs. ${amt} deposited successfully. Your current balance is: Rs. ${amount}`)
+              }
+              else
+              {
+                 alert(" Invalid amount to deposit. " );
+                 depositeMoney();
+              }
+           }
+           else
+           {
+              alert('Please create account first.');
+              bankApplication();
+           }
+        }  
+        function withdrawMoney()
+        {
+           let withdraw=+prompt('Enter amount to withdraw.');
+
+           if(accountNumber!==0)
+           {
+             if(withdraw>0)
+             {
+              
+              if(withdraw>amount || (amount-withdraw)<2000)
+              {
+                  alert("Insufficient Funds.");
+              }
+              else
+              {
+                  amount-=withdraw;
+                  alert(`Rs. ${withdraw} withdrawn successfully. Your current balance is: Rs. ${amount}`);
+              }
+            }
+            else
+            {
+                alert('Invalid amount to withdraw')
+                withdrawMoney();
+            }
+
+           }
+           else
+           {
+             alert('please create account first');
+             bankApplication();
+           }
+        }
+        function checkBalance()
+        {
+           if(accountNumber!==0)
+           {
+              alert(`Account number ${accountNumber} total balance ${amount}`);
+           }
+           else
+           {
+              alert('please create account first.');
+              bankApplication();
+           }
+        }
+       
+        function bankApplication()
+        {
+            
+            while(true)
+            {
+            Bankmenu();
+            let choice=+prompt('Enter your choice: ');
+            switch(choice)
+            {
+                case 1: createAccount();
+                        break;
+                case 2: depositeMoney();
+                        break;
+                case 3: withdrawMoney();
+                        break;
+                case 4: checkBalance();
+                        break;
+                case 5: alert('Thank you for banking with us.');
+                        exit();
+                default: alert('Invalid choice.')                                        
+            }   
+        }            
+        }
+        function Bankmenu()
+        {
+             alert(`--- Bank Account Menu --- 
+                  1. Create Account
+                  2. Deposit Money
+                  3. Withdraw Money
+                  4. Check Balance 
+                  5. Exit  
+            `);
+        }
+
+        bankApplication();
+
+     </script> 
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!-- 
+Que 5 : Write a 'JavaScript' program to check whether a year is leap year or not.
+-------
+
+Sample input  : let year = 2020 || let year = 2000 || let year = 2004
+Sample output : leap year
+
+Sample input  : let year = 2001 || let year = 2006
+Sample output : not leap year
+
+Note : Take the user input using prompt() function.
+ 
+-->
+<script>
+    let year=+prompt('Enter the year.');
+    if(year%4===0)
+    {
+       if(year%100!==0 || year%400===0)
+          console.log('Leap Year');
+       else
+         console.log('Not Leap Year');      
+    }
+    else
+      console.log('Not Leap Year');
+</script>

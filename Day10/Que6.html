@@ -1,0 +1,22 @@
+<!-- 
+ Que 6 :
+--------
+	Write a 'JavaScript' program to Calculate Average from an Array elements using the predefined method.
+	
+	- Define the numbers array and insert elements by taking the input from the user using the prompt() function.
+	- calculate the sum of the elements using the reduce() method and find the average by dividing the sum with the length of the array.
+
+	sample input : const nums = [10, 20, 30, 40, 50];
+	sample output : average of the array elements : 30
+
+-->
+
+<script>
+    const nums = [10, 20, 30, 40, 50];
+
+    let sum=nums.reduce((preVal,curVal)=>preVal+curVal);
+
+    let average=sum/nums.length;
+
+    document.write(`Average of the array elements : ${average}`);
+</script>

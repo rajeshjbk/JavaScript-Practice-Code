@@ -1,0 +1,42 @@
+<!-- 
+ Que 3 :
+--------
+	Write a 'JavaScript' program to Separate Strings and Numbers and print array using the forEach method.
+
+	 - The original array is containing both numbers and strings.
+	 - define two empty arrays: numbers and strings
+	 - use the .forEach() method to iterate through mixedArray
+		- check the type of the element using typeof operator and store the respective type in the array.
+		- if the type is string add the element into the string array else add it into the numbers array.
+
+	Sample input : 
+		let mixedArray = [12, "apple", 45, "banana", "cherry", 78, "orange"];
+	
+	sample output :
+		Numbers: [12, 45, 78]
+		Strings: ["apple", "banana", "cherry", "orange"]
+-->
+
+<script>
+    let mixedArray = [12, "apple", 45, "banana", "cherry", 78, "orange"];
+    let numbersArray=[];
+    let stringsArray=[];
+
+    for(let i=0; i<mixedArray.length; i++)
+    {
+       if(typeof mixedArray[i]==='string')
+       {
+           stringsArray.push(mixedArray[i]);
+       }
+       else
+       {
+            numbersArray.push(mixedArray[i]);
+       }
+    }
+    document.write(`Numbers: ${numbersArray}<br>`);
+
+    document.write(`Strings: ${stringsArray} <br>`);
+
+
+
+</script>

@@ -1,0 +1,46 @@
+<!-- 
+ Que 4 :
+-------
+	Write a 'JavaScript' program to Filter Even and Odd Numbers from array in separate arrays.
+
+	- The original array contains only the numeric values.
+	- your task is to find whether the array element is even or add
+	- Take 2 separate arrays : evenArr and oddArr.
+	- if the element is even add it into the evenArr else add it into the oddArr.
+
+	Sample input :
+                  Numbers Array : let orgArray =  [3, 12, 25, 45, 78]
+	Sample Output : 
+		  Even Array = 	[12, 78]
+		  Odd Array = [3, 25, 45,]
+
+-->
+<script>
+	/*
+        let n=+prompt("Enter the size of the array: ");
+        const arr=[n];
+        for(let i=0; i<n; i++)
+        {
+            arr[i]=+prompt(`Enter the ${i+1} elements.`);
+
+        }  
+	*/
+	    let numbers =  [3, 12, 25, 45, 78] 		
+		const evenArr=[];
+		const oddArr=[];
+
+	    for(let i=0; i<numbers.length; i++)
+		{
+			if(numbers[i]%2===0)
+			{
+               evenArr.push(numbers[i]);
+			} 
+			else
+			{
+               oddArr.push(numbers[i]);
+			}
+		}
+		document.write(`even Array = ${evenArr}<br>`);
+		document.write(`odd Array = ${oddArr}<br>`);
+
+</script>

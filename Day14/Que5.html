@@ -1,0 +1,38 @@
+<!-- 
+que 5 :
+--------
+	Write a 'JavaScript' program to print the employee information using set function.
+
+	Explanation : 
+		-> create an object named EmployeeDetails = {}
+		-> store the employee details like Name, Address, Designation, salary, setSalary(sal)(functional expression to update employee salary)
+		-> update the designation and salary of the employee
+		-> print the updated data in console.
+
+	Sample input : 
+		-> Enter the name of the employee : john
+		-> Enter address : Hyderabad
+		-> Enter designation : Developer
+		-> Enter salary : 20000
+	
+	Expected Output : 
+		updated salary : 30000 
+-->
+
+<script>
+    const EmployeeDetails={
+        employeeName:'john',
+        address:'Hyderabad',
+        designation:'Developer',
+        salary:'20000',
+        setSalary:function(){
+
+           return EmployeeDetails.salary=30000;
+	   }
+    };
+
+	EmployeeDetails.designation = "Senior Developer";
+	console.log(`Updated Designation: ${EmployeeDetails.designation}`);
+    console.log(`Updated Salary: ${EmployeeDetails.setSalary()}`);
+    
+</script>

@@ -1,0 +1,38 @@
+<!-- 
+ Ques 1 :
+--------
+Write a JavaScript program to check if two given strings are anagrams of each other. Two strings are considered anagrams if they contain the same characters in the same frequency but arranged differently.
+
+
+Test Case 1 :
+Input: "listen", "silent"
+Output: "listen and silent are anagrams"
+
+Test Case 2 :
+Input: "hello", "world"
+Output: "hello and world are NOT anagrams"
+
+Test Case 3:
+Input: "Dormitory", "Dirtyroom"
+Output: "Dormitory and Dirtyroom are anagrams"
+
+-->
+<script>
+  let str1 = prompt("Enter a First String: ");
+  let str2 = prompt("Enter a Second String: ");
+
+  let l1 = str1.length;
+  let l2 = str2.length;
+
+  if (l1 !== l2) {
+     console.log("Not Anagram");
+  }
+  let a = str1.split("").sort().join("");
+  let b = str2.split("").sort().join("");
+
+  if (a === b) {
+    console.log("Anagram");
+  } else {
+    console.log("Not Anagram");
+  }
+</script>

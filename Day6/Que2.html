@@ -1,0 +1,45 @@
+<!-- 
+Que 2 :
+=======
+
+Write a 'JavaScript' program to perform a arithmetic operation on two numbers by using Switch Case. 
+Take the operators(+,-,*,/,%) as cases and take the input from the user that what kind of operation user want to do on two number.
+
+Sample input :
+
+Enter num1 :10
+Enter num2 :20
+Enter operation : *
+
+
+Sample output :
+
+Multiplication is :200
+ 
+-->
+<script>
+    let num1=+prompt('Enter num1 :');
+    let num2=+prompt('Enter num2 :');
+    let operation =prompt("Enter operation :");
+    switch(operation)
+    {
+        case '+':
+            console.log(`Addition is : ${num1+num2}`);
+            break;
+        case '-':
+            console.log(`Subtraction is : ${num1-num2}`);
+            break;
+        case '*':
+            console.log(`Multiplication is : ${num1*num2}`);
+            break;
+        case '/':
+            console.log(`Division is : ${num1/num2}`);
+            break;       
+        case '%':
+            console.log(`Module is : ${num1%num2}`);
+            break;  
+        default:
+            console.log('Invalid operation');           
+    }
+
+</script>

@@ -1,0 +1,43 @@
+<!-- 
+ Write a 'JavaScript' program to Separate Strings and Numbers and print array using the forEach method.
+
+	- Define the array mixed of the string and number type elements.
+	- separate the string and the number in separate arrays using filter() method.
+	
+	sample input :
+			let mixedArr = ['apple', 10, 'banana', 20, 'cherry', 30];
+	sample output:
+			string Array = ['apple', 'banana', 'cherry']
+			number array = [10, 20, 30]
+-->
+
+<script>
+  let mixedArr = ["apple", 10, "banana", 20, "cherry", 30];
+
+  //Using experession fun
+
+  // let stringArray=mixedArr.filter(function(e){
+  //           return (typeof e === typeof'string');
+  // })
+
+  // Using arrow fun
+  let stringArray = mixedArr.filter((e) => typeof e === typeof "string");
+  document.write(`String Array: ${stringArray}<br>`);
+
+  // printing array elements by using forEach()
+//   stringArray.forEach(e=>document.writeln(`${e} `));
+
+  //Using experession fun
+
+//   let numberArray=mixedArr.filter(function(e){
+//             return (typeof e === 'number');
+//   })
+
+  // Using arrow fun
+  let numberArray = mixedArr.filter((e) => typeof e ===  'number');
+  document.write(`Number Array: ${numberArray}`);
+  // printing array elements by using forEach()
+//    numberArray.forEach(e=>document.writeln(`${e} `));
+
+
+</script>

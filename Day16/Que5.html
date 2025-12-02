@@ -1,0 +1,157 @@
+<!-- 
+ Que 5 :
+--------
+
+Image Gallery
+
+Description: Create an image gallery where clicking on a thumbnail displays the full-sized image.
+
+Requirements:
+
+A row of thumbnail images.
+
+A larger display area for the full-sized image.
+
+Clicking a thumbnail should display the corresponding full-sized image in the display area.
+
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f8f9fa;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+        .gallery-container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .main-image-container {
+            width: 100%;
+            height: 500px;
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            background-color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .main-image {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+            transition: opacity 0.3s ease;
+        }
+        .thumbnail-container {
+            display: flex;
+            gap: 15px;
+            overflow-x: auto;
+            padding: 10px 0;
+        }
+        .thumbnail {
+            width: 120px;
+            height: 90px;
+            object-fit: cover;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+            border: 2px solid transparent;
+        }
+        .thumbnail:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        .thumbnail.active {
+            border: 2px solid #4285f4;
+            box-shadow: 0 0 0 3px rgba(66, 133, 244, 0.3);
+        }
+        .image-title {
+            text-align: center;
+            font-size: 1.2rem;
+            color: #444;
+            margin-top: 10px;
+            font-weight: 500;
+        }
+        /* Scrollbar styling for thumbnails */
+        .thumbnail-container::-webkit-scrollbar {
+            height: 8px;
+        }
+        .thumbnail-container::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+        .thumbnail-container::-webkit-scrollbar-thumb {
+            background: #888;
+            border-radius: 10px;
+        }
+        .thumbnail-container::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+    </style>
+</head>
+<body>
+    <h1>Image Gallery</h1>
+    <div class="gallery-container">
+        <div class="main-image-container">
+            <img id="mainImage" class="main-image" src="https://source.unsplash.com/random/800x600?nature" alt="Main Image">
+        </div>
+        <div id="imageTitle" class="image-title">Nature Landscape</div>
+        <div class="thumbnail-container">
+            <img class="thumbnail active" src="https://source.unsplash.com/random/300x200?nature" alt="Nature" onclick="changeImage(this, 'https://source.unsplash.com/random/800x600?nature', 'Nature Landscape')">
+            <img class="thumbnail" src="https://source.unsplash.com/random/300x200?city" alt="City" onclick="changeImage(this, 'https://source.unsplash.com/random/800x600?city', 'City View')">
+            <img class="thumbnail" src="https://source.unsplash.com/random/300x200?animal" alt="Animal" onclick="changeImage(this, 'https://source.unsplash.com/random/800x600?animal', 'Wild Animal')">
+            <img class="thumbnail" src="https://source.unsplash.com/random/300x200?food" alt="Food" onclick="changeImage(this, 'https://source.unsplash.com/random/800x600?food', 'Delicious Food')">
+            <img class="thumbnail" src="https://source.unsplash.com/random/300x200?architecture" alt="Architecture" onclick="changeImage(this, 'https://source.unsplash.com/random/800x600?architecture', 'Modern Architecture')">
+            <img class="thumbnail" src="https://source.unsplash.com/random/300x200?beach" alt="Beach" onclick="changeImage(this, 'https://source.unsplash.com/random/800x600?beach', 'Tropical Beach')">
+            <img class="thumbnail" src="https://source.unsplash.com/random/300x200?mountain" alt="Mountain" onclick="changeImage(this, 'https://source.unsplash.com/random/800x600?mountain', 'Snowy Mountain')">
+            <img class="thumbnail" src="https://source.unsplash.com/random/300x200?technology" alt="Technology" onclick="changeImage(this, 'https://source.unsplash.com/random/800x600?technology', 'Modern Technology')">
+        </div>
+    </div>
+
+    <script>
+        function changeImage(thumbnail, imageUrl, title) {
+            const mainImage = document.getElementById('mainImage');
+            const imageTitle = document.getElementById('imageTitle');
+            
+            // Add loading effect
+            mainImage.style.opacity = '0.5';
+            
+            // Load new image
+            const newImage = new Image();
+            newImage.src = imageUrl;
+            newImage.onload = function() {
+                mainImage.src = imageUrl;
+                mainImage.alt = thumbnail.alt;
+                mainImage.style.opacity = '1';
+                imageTitle.textContent = title;
+                
+                // Update active thumbnail
+                document.querySelectorAll('.thumbnail').forEach(img => {
+                    img.classList.remove('active');
+                });
+                thumbnail.classList.add('active');
+            };
+            
+            // Handle potential image loading errors
+            newImage.onerror = function() {
+                mainImage.style.opacity = '1';
+                alert('Error loading image. Please try another one.');
+            };
+        }
+    </script>
+</body>
+</html>

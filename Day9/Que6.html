@@ -1,0 +1,28 @@
+<!-- 
+Que 6 :
+--------
+	Write a 'JavaScript' program to print Sum of All array elements.
+
+	- your task is to take the numbers array and the elements from the user using the prompt() function.
+	- you have to find and print the sum of the all array elements.
+
+	sample input:
+			let numbers = [45, 3, 25, 78, 12];
+
+	Sample output : 
+			The sum of array elements is : 163
+ 
+-->
+
+<script>
+     let numbers = [45, 3, 25, 78, 12];
+
+     let sum=0;
+
+     for(let i=0; i<numbers.length; i++)
+     {
+        sum+=numbers[i];
+     }
+
+     document.write(`The sum of array elements is : ${sum}`);
+</script>

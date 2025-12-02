@@ -1,0 +1,42 @@
+<!-- 
+Que 2 :
+---------
+	Write a 'JavaScript' program to store and print the books data using for in loop.
+
+	Explanation :
+		-> create an object named BookDetails = {}
+		-> store the employee details like title, author, year
+		-> print the data in console.
+
+	Sample input : 
+		-> Enter the book title: "Eloquent JavaScript"
+		-> Enter name of the author: "Marijn Haverbeke"
+		-> Enter year: 2018
+		
+	
+	Expected Output : 
+		title: "Eloquent JavaScript"
+   		author: "Marijn Haverbeke"
+    	year: 2018
+ 
+-->
+<script>
+    // const BookDetails = {
+    //     title:"Eloquent Java",
+    //     author:'Marijn Haverbek',
+    //     year:'2018'
+    // }
+
+    const BookDetails={};
+
+    BookDetails.title=prompt('Enter the book title: ');
+    BookDetails.author=prompt('Enter name of the author:  ');
+    BookDetails.year=prompt('Enter year: ');
+
+    console.log(`title: ${BookDetails.title}`);
+    console.log(`author: ${BookDetails.author}`);
+    console.log(`year: ${BookDetails.year}`);
+    
+
+</script>
+ 

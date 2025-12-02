@@ -1,0 +1,59 @@
+<!-- 
+ Que 2 :
+--------
+	Write a 'JavaScript' program to sort the numbers array using selection sort technique without using predefined function.
+
+	- The selection sort technique is the normal sorting technique used to sort the array by comparing the elements and swapping them.
+
+	Sample Input :
+			let numbers = [45, 3, 25, 78, 12];
+	Sample output :
+			Ascending Order: [3, 12, 25, 45, 78]
+			Descending Order: [78, 45, 25, 12, 3] 
+-->
+<script>
+    //   Take the input from the user
+    /*
+        let n=+prompt("Enter the size of the array: ");
+        const arr=[n];
+        for(let i=0; i<n; i++)
+        {
+            arr[i]=+prompt(`Enter the ${i+1} elements.`);
+
+        }  
+    */
+
+        let arr = [45, 3, 25, 78, 12];
+
+        document.write(`Before sorting Array values are: ${arr}`);
+        
+        for(let i=0; i<arr.length-1; i++)
+        {
+            for(let j=i+1; j<arr.length; j++)
+           {
+               if(arr[i]>arr[j])
+               {
+                   let t=arr[i];
+                   arr[i]=arr[j];
+                   arr[j]=t;
+               }
+           }
+        }
+        document.write(`<br>Array Sorting in Acending order: ${arr}`);
+
+        for(let i=0; i<arr.length-1; i++)
+        {
+            for(let j=i+1; j<arr.length; j++)
+           {
+               if(arr[i]<arr[j])
+               {
+                   let t=arr[i];
+                   arr[i]=arr[j];
+                   arr[j]=t;
+               }
+           }
+        }
+        document.write(`<br>Array Sorting in Descending order: ${arr}`);
+
+
+    </script>

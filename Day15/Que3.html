@@ -1,0 +1,45 @@
+<!-- 
+Que 3
+------
+	Creating a Student Object
+
+	 You're developing a student management system for a school. Each student has specific properties like name, age, and grade. These properties are useful for maintaining 	records and tracking student information.
+
+	-> create a constructor function studentRecords()
+		-> parameters : name, age, grade
+	-> create the 4 objects of the constructor function by initializing different values.
+	-> print all objects on the console. 
+-->
+<script>
+  // Constructor function for StudentRecords
+  function StudentRecords(name, age, grade) {
+    this.name = name;
+    this.age = age;
+    this.grade = grade;
+
+    // Method to display student information
+    this.displayInfo = function () {
+      return `${this.name}, Age: ${this.age}, Grade: ${this.grade}`;
+    };
+  }
+
+  // Creating 4 student objects
+  const student1 = new StudentRecords("Rahul Sharma", 15, "10th");
+  const student2 = new StudentRecords("Priya Patel", 14, "9th");
+  const student3 = new StudentRecords("Amit Singh", 16, "11th");
+  const student4 = new StudentRecords("Neha Gupta", 15, "10th");
+
+  // Printing all objects to the console
+  console.log("Student Records:");
+  console.log("1.", student1.displayInfo());
+  console.log("2.", student2.displayInfo());
+  console.log("3.", student3.displayInfo());
+  console.log("4.", student4.displayInfo());
+
+  // Displaying the raw objects
+  console.log("\nComplete Student Objects:");
+  console.log(student1);
+  console.log(student2);
+  console.log(student3);
+  console.log(student4);
+</script>

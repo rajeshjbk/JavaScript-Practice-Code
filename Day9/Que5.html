@@ -1,0 +1,19 @@
+<!-- 
+Que 5 :
+--------
+	Write a 'JavaScript' program to create an array of 10 image names an display the images on the webpage using forEach method.
+
+	- The array should contain the image file path as a element.
+	- by taking the img tag inside the document.write() function you have to print the images on the webpage using string interpolation(backtiks).
+	- iterate over the array and print insert each element into the img tag inside document.write() function. 
+-->
+
+<script>
+    let imgArray=['1.jpeg','2.jpeg','3.jpeg','4.jpeg','5.jpeg','6.jpeg','7.jpeg','8.jpeg','9.jpeg','10.jpeg']
+
+    imgArray.forEach(function(e){ 
+        document.write(`<img src=${e}  width="200px" height="200px">`)
+        }
+    );
+    
+</script>

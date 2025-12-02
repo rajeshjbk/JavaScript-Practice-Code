@@ -1,0 +1,60 @@
+<!-- 
+Que 2 :
+========
+
+	Write a 'JavaScript' program to print the all prime numbers in a given range using Functions.
+
+	-> declare a function called isPrime() which returns the Boolean value either true or false.
+	-> declare another function called rangeNumbers()
+		-> this function accepts two parameters number1 and number2 which is a range from where you have to find the prime numbers.
+		-> take 1 for loop and inside that call isPrime() function that accepts the single parameter and checks whether its prime or not.
+		-> using the if condition check the isPrime() function is returning true or false if it return true print the number.
+
+	imp : 
+		Functions : 
+			1) isPrime()
+				-> parameters : number
+				-> Return Type : Boolean
+			2) rangeNumbers()
+				-> parameters : num1, num2.
+				-> no return.
+				-> prints prime number.
+
+	Sample input : 
+			Enter first number : 10 
+			Enter second number : num2 = 100
+
+	Expected output : 
+			11 13 17 19 23 29 31 37 41 43 47 53 59 61 67 71 73 79 83 89 97 
+-->
+
+<script>
+    function isPrime(num)
+    {
+      let count=0;
+      for(let i=1; i<=num/2; i++)
+      {
+        if(num%i===0)
+         {
+            count++;
+         }  
+      }
+      if(count<2 && num!==1)
+         {
+            return true;
+         }
+      return false;
+    }
+    function rangeNumbers(num1, num2)
+    {
+        for(let i=num1; i<=num2; i++)
+        {
+            let prime=isPrime(i);
+            if(prime===true)
+                document.write(`${i} `);
+        }
+    }
+    let num1=+prompt('Enter first number: ');
+    let num2=+prompt('Enter second number: ');
+    rangeNumbers(num1,num2);
+</script>

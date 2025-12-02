@@ -1,0 +1,29 @@
+<!-- 
+ Que-5
+ Write a 'JavaScript' program Convert Names to Uppercase in array using predefined method.
+	- Define the string array and insert the elements by taking the input from the user using the prompt() function.
+	- convert the each element to uppercase using the map() function.
+	- store the converted elements into separate array and print it.
+
+	sample input : 
+			let namesArray = ["ravindra","rohit","aniket"];
+	sample output : 
+			uppercase names : [ 'RAVINDRA', 'ROHIT', 'ANIKET' ];
+
+-->
+
+<script>
+    let namesArray = ["ravindra","rohit","aniket"];
+
+    //By using expression function
+
+	// let uppercaseNames=namesArray.map(function(name){
+    //                          return name.toUpperCase();
+	//                     });
+    
+	//By using arrow function
+	// let uppercaseNames=namesArray.map(name => name.toUpperCase());
+		                         
+    document.write(`Uppercase names: ${uppercaseNames}`);
+
+</script>

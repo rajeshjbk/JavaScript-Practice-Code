@@ -1,0 +1,102 @@
+
+Que 1 :
+=======
+	
+	Write a 'JavaScript' program to find the square of the number using function.
+	
+	-> declare a function called findSquare(num) which prints the square of the given number.
+	
+		-> parameters : number
+		-> no return
+
+	
+=================================================================================================================================================================
+
+Que 2 :
+========
+
+	Write a 'JavaScript' program to print the all prime numbers in a given range using Functions.
+
+	-> declare a function called isPrime() which returns the Boolean value either true or false.
+	-> declare another function called rangeNumbers()
+		-> this function accepts two parameters number1 and number2 which is a range from where you have to find the prime numbers.
+		-> take 1 for loop and inside that call isPrime() function that accepts the single parameter and checks whether its prime or not.
+		-> using the if condition check the isPrime() function is returning true or false if it return true print the number.
+
+	imp : 
+		Functions : 
+			1) isPrime()
+				-> parameters : number
+				-> Return Type : Boolean
+			2) rangeNumbers()
+				-> parameters : num1, num2.
+				-> no return.
+				-> prints prime number.
+
+	Sample input : 
+			Enter first number : 10 
+			Enter second number : num2 = 100
+
+	Expected output : 
+			11 13 17 19 23 29 31 37 41 43 47 53 59 61 67 71 73 79 83 89 97
+
+=================================================================================================================================================================
+
+Que 3 :
+=======
+	Write a 'JavaScript' program to find all the Armstrong numbers in between 100 to 10000 by using function. 
+
+
+	-> create power(n, n1) function
+		-> parameters : number
+		-> return type : number
+
+		-> in this function parameter it will accept the single digit of the number and a number.
+		-> this function finds the power of the number raise to the total digits of the given number, call calculateDigits() function inside this function to get the count of 			   digits present in a number and according to that it will return the power of the single digit.
+	
+	-> create isArmstrong(n, n1) function
+		-> parameters : number
+		-> return type : Boolean
+
+		-> in this function parameter it will accept the given number and the sum of the digits from the printNumber() function it will compare the given number with sum of digits 		   and returns true if both are equal otherwise returns false.
+		-> this function checks whether the number is Armstrong or not and return true if the number is Armstrong otherwise it returns false.
+
+	-> create calculateDigits(n) function
+		-> parameter : number
+		-> return type : number
+
+		-> in this function parameter it will accept the given number and return the count of the digits present in the number, call this function inside the power() function to 		   get the count of the digits present in the number and calculate the power of the number raised to count of the digits returned by the function.
+		-> this function calculates and returns the number of digits of given number.
+
+
+	-> create printNumber(start, end) function
+		-> parameters : number
+		-> no return
+
+		-> this will be the main function which accepts the range of the numbers and inside this function you have to call power() function and isArmstrong() function according to 		   your logic.
+		-> inside this function call the power() function by passing the original number and the single digit of the number to find the power of the number and digit count.
+		-> after storing the power() function returned value in a sum variable pass that value and the number to isArmstrong() function for comparison.
+
+	 
+
+	Sample input : n1 = 1 and n2 = 10000
+
+	Sample output : 
+
+		Armstrong numbers between 100 and 10000 are:
+
+		153
+
+		370
+
+		371
+
+		407
+
+		1634
+
+		8208
+
+		9474
+
+	
